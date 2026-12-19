@@ -17,6 +17,30 @@
   tags: [trustworthy AI]
 
 # ---------------- published
+- title: "Learning the Geometry of Drifting Models: Persistent Representations for One-Step Generation"
+  authors: [Doudou Zhang, Wenwen Hou, Yilin Chen, "**Qi Chen**✉"]
+  publisher: ICLR 2027
+  date: 2027-04-01
+  type: paper
+  highlight: true
+  tags: [generative models, flow models]
+
+- title: "RL Does Not Always Forget Less: Understanding Learning and Retention in LLM Post-Training"
+  authors: [Wenwen Hou, Gezheng Xu, Doudou Zhang, Changjian Shui, "**Qi Chen**✉"]
+  publisher: ICLR 2027
+  date: 2027-04-01
+  type: paper
+  highlight: true
+  tags: [LLM post-training, continual learning]
+
+- title: "Shift-Aware Score Transport for Privacy Auditing Without Retraining"
+  authors: [Yaohong Yang, Gauri Pradhan, "**Qi Chen**", Samuel Kaski, Antti Honkela]
+  publisher: ICLR 2027
+  date: 2027-04-01
+  type: paper
+  highlight: true
+  tags: [trustworthy AI, privacy]
+
 - title: Informing Acquisition Functions via Foundation Models for Molecular Discovery
   authors: ["**Qi Chen**✉", Fabio Ramos, Alan Aspuru-Guzik, "Florian Shkurti✉"]
   publisher: NeurIPS 2026
