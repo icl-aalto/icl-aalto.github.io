@@ -9,6 +9,13 @@
 # Author markers: ✉ corresponding, † equal contribution. Lab PI in bold.
 
 # ---------------- under review
+- title: "GRAVITY: Physically Grounded Audio-Visual Object Removal"
+  authors: [Zijun Cui, Weiguo Pian, Kai Wang, Saksham Singh Kushwaha, Sayan Nag, "**Qi Chen**", Kuldeep Kulkarni, Yapeng Tian]
+  publisher: Under review
+  type: preprint
+  highlight: true
+  tags: [generative models, audio-visual]
+
 - title: "Position: Dataset Misuse Risk Evaluation Requires Operationalizing the Burden of Proof"
   authors: [Xing Shen, Yifan Qin, Gezheng Xu, "**Qi Chen**", Changjian Shui]
   publisher: Under review

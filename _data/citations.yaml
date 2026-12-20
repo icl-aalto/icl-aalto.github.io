@@ -1,5 +1,23 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- title: 'GRAVITY: Physically Grounded Audio-Visual Object Removal'
+  authors:
+  - Zijun Cui
+  - Weiguo Pian
+  - Kai Wang
+  - Saksham Singh Kushwaha
+  - Sayan Nag
+  - '**Qi Chen**'
+  - Kuldeep Kulkarni
+  - Yapeng Tian
+  publisher: Under review
+  type: preprint
+  highlight: true
+  tags:
+  - generative models
+  - audio-visual
+  plugin: sources.py
+  file: sources.yaml
 - title: 'Position: Dataset Misuse Risk Evaluation Requires Operationalizing the Burden
     of Proof'
   authors:
